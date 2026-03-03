@@ -1,8 +1,13 @@
 # The Grand Crest – Guest App
 
-A modern cabin booking web application where guests can sign in using Google or email, browse and book cabins for selected dates, manage their profile, and view, edit, or cancel their reservations. Built with **Next.js** and **Tailwind CSS**, it integrates with [The Grand Crest API](https://the-grand-crest-api.onrender.com/api/v1) to provide a secure and seamless end-to-end booking experience.
 
----
+
+A modern cabin booking web application where guests can sign in using Google or email, browse and book cabins for selected dates, manage their profile, and view, edit, or cancel their reservations. Built with Next.js and Tailwind CSS, it integrates with The Grand Crest API to provide a secure and seamless end-to-end booking experience.
+
+
+🌐 Backend API: https://the-grand-crest-api.onrender.com
+
+🌐 Deployed URL: https://the-grand-crest-guest-app-ucx5.vercel.app
 
 ## Features
 
@@ -17,13 +22,13 @@ A modern cabin booking web application where guests can sign in using Google or 
 
 ## Tech Stack
 
-| Technology                               | Purpose                                  |
-| ---------------------------------------- | ---------------------------------------- |
-| [Next.js](https://nextjs.org/)           | React framework with App Router & SSR    |
-| [Tailwind CSS](https://tailwindcss.com/) | Utility-first styling                    |
-| JavaScript (ES6+)                        | Application logic                        |
-| Next.js Middleware                       | Route protection & authentication guards |
-| The Grand Crest API                      | Backend REST service                     |
+| Technology | Purpose |
+|---|---|
+| [Next.js](https://nextjs.org/) | React framework with App Router & SSR |
+| [Tailwind CSS](https://tailwindcss.com/) | Utility-first styling |
+| JavaScript (ES6+) | Application logic |
+| Next.js Middleware | Route protection & authentication guards |
+| The Grand Crest API | Backend REST service |
 
 ---
 
@@ -99,12 +104,12 @@ the-grand-crest-guest-app/
 
 ## Available Scripts
 
-| Script          | Description                                      |
-| --------------- | ------------------------------------------------ |
-| `npm run dev`   | Start the development server at `localhost:3000` |
-| `npm run build` | Build the application for production             |
-| `npm run start` | Start the production server                      |
-| `npm run lint`  | Run ESLint to check for code issues              |
+| Script | Description |
+|--------|-------------|
+| `npm run dev` | Start the development server at `localhost:3000` |
+| `npm run build` | Build the application for production |
+| `npm run start` | Start the production server |
+| `npm run lint` | Run ESLint to check for code issues |
 
 ---
 
