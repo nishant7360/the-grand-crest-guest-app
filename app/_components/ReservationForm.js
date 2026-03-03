@@ -23,8 +23,6 @@ function ReservationForm({ cabin, user }) {
       ? { startDate, endDate, numNights, cabinPrice, cabinId: _id }
       : null;
 
-  const createBookingWithData = createBooking.bind(null, bookingData);
-
   return (
     <div className="scale-100 md:scale-[1.01]">
       <div className="bg-primary-800 text-primary-300 px-6 sm:px-10 md:px-16 py-2 flex justify-between items-center gap-4 flex-wrap">
@@ -44,7 +42,8 @@ function ReservationForm({ cabin, user }) {
 
       <form
         action={async (formData) => {
-          await createBookingWithData(formData);
+          if (!bookingData) return;
+          await createBooking(bookingData, formData);
           resetRange();
         }}
         className="bg-primary-900 py-6 sm:py-8 md:py-10 px-6 sm:px-10 md:px-16 text-base sm:text-lg flex gap-5 flex-col"

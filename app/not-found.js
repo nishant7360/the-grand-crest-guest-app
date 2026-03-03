@@ -23,7 +23,7 @@ function NotFound() {
         </h1>
 
         <p className="text-primary-300 text-lg max-w-sm mx-auto font-light">
-          The page you're looking for has wandered off the trail.
+          The page you&apos;re looking for has wandered off the trail.
         </p>
 
         <div className="pt-4">
